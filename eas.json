@@ -1,0 +1,42 @@
+{
+  "cli": {
+    "version": ">= 16.26.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_PROJECT_ID": "b9434277-6dd1-462b-b910-48fa2e2284e2",
+        "EXPO_PUBLIC_API_URL": "https://sculpta-app-p2tjj.ondigitalocean.app",
+        "EXPO_PUBLIC_POSTHOG_API": "phc_7b91311RIPYd0XsoQUPMOSVV5T3A3TDHqVNRXNfPlz7",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "380164457128-1tjmmhh66latqj9gbubjp36ja30guj61.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "380164457128-qn6ee6bkjug0ehee9ed5l22cu12jtaa0.apps.googleusercontent.com"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_PROJECT_ID": "b9434277-6dd1-462b-b910-48fa2e2284e2",
+        "EXPO_PUBLIC_API_URL": "https://sculpta-app-p2tjj.ondigitalocean.app",
+        "EXPO_PUBLIC_POSTHOG_API": "phc_7b91311RIPYd0XsoQUPMOSVV5T3A3TDHqVNRXNfPlz7",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "380164457128-1tjmmhh66latqj9gbubjp36ja30guj61.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "380164457128-qn6ee6bkjug0ehee9ed5l22cu12jtaa0.apps.googleusercontent.com"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_PROJECT_ID": "b9434277-6dd1-462b-b910-48fa2e2284e2",
+        "EXPO_PUBLIC_API_URL": "https://sculpta-app-p2tjj.ondigitalocean.app",
+        "EXPO_PUBLIC_POSTHOG_API": "phc_7b91311RIPYd0XsoQUPMOSVV5T3A3TDHqVNRXNfPlz7",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "380164457128-1tjmmhh66latqj9gbubjp36ja30guj61.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "380164457128-qn6ee6bkjug0ehee9ed5l22cu12jtaa0.apps.googleusercontent.com"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
